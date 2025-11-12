@@ -42,5 +42,8 @@ Photographer replies in the **DM thread** with a Drive link (or uses the API).
 `complete_photo_request()` stores the link + completion time → Slack messages update to “Completed.”  
 Submitter is notified; DI/Illio requests omit the Drive link in that DM.
 
+### Sequence Diagram
+Note that this is a simplified diagram. Photographers can also claim and complete from the frontend, though the most common way to do so is through Slack. The sequence flow is nearly identical. This diagram also does not include the "delete" functionality.
 
+<img width="50%" height="auto" alt="Photo Requests-2025-11-12-043805" src="https://github.com/user-attachments/assets/82c745fb-503a-4af5-8fc5-6203b93b9de6" />
 
