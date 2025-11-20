@@ -1,6 +1,5 @@
 # The Central Backend Wiki
 
-
 ## Files and Directories
 ```
 central-backend
