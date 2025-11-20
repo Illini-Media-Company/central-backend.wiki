@@ -10,7 +10,7 @@ central-backend
 │   ├── json_store.py
 │   ├── kv_store.py
 │   ├── map_point.py
-│   ├── <a href="https://github.com/gmarciani">photo_request.py</a>
+│   ├── <a href="https://github.com/Illini-Media-Company/central-backend/wiki/Photo-Requests">photo_request.py</a>
 │   ├── social_post.py
 │   ├── story.py
 │   └── user.py
@@ -61,7 +61,7 @@ central-backend
 │   │   ├── breaking_slackbot.py
 │   │   ├── copy_editing.py
 │   │   ├── employee_agreement_slackbot.py
-│   │   └── photo_request.py
+│   │   └── <a href="https://github.com/Illini-Media-Company/central-backend/wiki/Photo-Requests">photo_request.py</a>
 │   ├── all_tools.py
 │   ├── changelog_parser.py
 │   ├── gcal.py
@@ -84,7 +84,7 @@ central-backend
 │   ├── illordle.py 
 │   ├── map_points.py
 │   ├── overlooked.py
-│   ├── photo_request.py
+│   ├── <a href="https://github.com/Illini-Media-Company/central-backend/wiki/Photo-Requests">photo_request.py</a>
 │   ├── retool_apps.py
 │   ├── rotate_tv.py
 │   ├── socials.py
