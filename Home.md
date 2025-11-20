@@ -1,4 +1,5 @@
 # Files and Directories
+
 ```
 central-backend
 ├── db
@@ -94,5 +95,4 @@ central-backend
 ├── constants.py
 ├── index.yaml
 └── main.py
-
 ```
