@@ -1,5 +1,7 @@
-Welcome to the central-backend wiki!
+# The Central Backend Wiki
 
+
+## Files and Directories
 ```
 central-backend
 ├── db
@@ -91,5 +93,9 @@ central-backend
 │   ├── socials.py
 │   └── users.py
 ├── app.yaml
+├── CHANGELOG.md
+├── constants.py
+├── index.yaml
+└── main.py
 
 ```
