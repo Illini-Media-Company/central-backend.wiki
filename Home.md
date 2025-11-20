@@ -1,9 +1,8 @@
 Welcome to the central-backend wiki!
 
 ```
-.
+central-backend
 ├── db
-│   ├── __init__.py
 │   ├── all_tools.py
 │   ├── employee_agreement.py
 │   ├── food_truck.py
@@ -40,5 +39,57 @@ Welcome to the central-backend wiki!
 │   ├── api_query.html
 │   ├── base.html
 │   ├── breaking.html
+│   ├── changelog.html
+│   ├── employee_agreement_admin.html
+│   ├── employee_agreement_dashboard.html
+│   ├── food_truck_admin.html
+│   ├── food_truck_dash.html
+│   ├── illordle.html
+│   ├── index.html
+│   ├── map_point.html
+│   ├── retool.html
+│   ├── rotatingtv_dash.html
+│   ├── rotatingtv_display.html
+│   ├── socials.html
+│   ├── url_history.html
+│   └── yurr.html
+├── util
+│   ├── helpers
+│   │   ├── ap_datetime.py
+│   │   └── email_to_slackid.py
+│   ├── slackbots
+│   │   ├── _slackbot.py
+│   │   ├── breaking_slackbot.py
+│   │   ├── copy_editing.py
+│   │   ├── employee_agreement_slackbot.py
+│   │   └── photo_request.py
+│   ├── all_tools.py
+│   ├── changelog_parser.py
+│   ├── gcal.py
+│   ├── illordle_generate_word.py
+│   ├── map_point.py
+│   ├── retool.py
+│   ├── scheduler.py
+│   ├── security.py
+│   ├── social_post.py
+│   └── stories.py
+├── views
+│   ├── all_tools.py
+│   ├── breaking_news.py
+│   ├── constant_contact.py
+│   ├── content_doc.py
+│   ├── copy_schedule.py
+│   ├── employee_agreement.py
+│   ├── food_truck.py
+│   ├── groups.py
+│   ├── illordle.py 
+│   ├── map_points.py
+│   ├── overlooked.py
+│   ├── photo_request.py
+│   ├── retool_apps.py
+│   ├── rotate_tv.py
+│   ├── socials.py
+│   └── users.py
+├── app.yaml
 
 ```
